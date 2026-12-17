@@ -22,3 +22,6 @@ Git, GitHub, HTML and CSS (planned)
 
 ## Current Status
 Planning and documentation stage. The website pages are not built yet.
+## Future Improvements
+- Add a photo gallery
+- Add a project search
